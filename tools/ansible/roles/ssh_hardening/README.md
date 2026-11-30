@@ -457,7 +457,7 @@ sudo ufw status numbered
 
 - **SSH Hardening Guide:** https://www.ssh.com/academy/ssh/sshd_config
 - **UFW Documentation:** https://help.ubuntu.com/community/UFW
-- **Fail2ban Manual:** https://www.fail2ban.org/wiki/index.php/Main_Page
+- **Fail2ban Manual:** https://github.com/fail2ban/fail2ban
 - **CIS Ubuntu Benchmark:** https://www.cisecurity.org/benchmark/ubuntu_linux
 - **Mozilla SSH Guidelines:** https://infosec.mozilla.org/guidelines/openssh
 
