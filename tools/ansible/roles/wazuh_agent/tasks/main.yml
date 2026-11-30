@@ -29,6 +29,13 @@
       changed_when: true
       when: not wazuh_gpg_key.stat.exists or wazuh_gpg_key.stat.size == 0
 
+    - name: Let apt's unprivileged verifier read the key under a restrictive umask
+      ansible.builtin.file:
+        path: /usr/share/keyrings/wazuh-archive-keyring.gpg
+        owner: root
+        group: root
+        mode: "0644"
+
     - name: Add repository
       ansible.builtin.copy:
         dest: /etc/apt/sources.list.d/wazuh.list
