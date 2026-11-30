@@ -13,7 +13,7 @@ and this project adheres to
 ### Fixed
 
 - **wazuh_agent** — the apt keyring is set to `0644`. Under a restrictive
-  umask such as the golden images' `027`, `gpg --dearmor` wrote it `0640`,
+  umask such as `027`, `gpg --dearmor` wrote it `0640`,
   apt's unprivileged `_apt` verifier could not read it, and `apt update`
   failed on Debian 13.
 
